@@ -1,0 +1,13 @@
+check	stable_key	current_rows	baseline_rows	equal_within_tolerance	detail
+Patient membership and TNBC/non-TNBC labels	stable_patient_id	130	130	TRUE	all.equal passed
+Full-precision target expression inputs	stable_patient_id	130	130	TRUE	all.equal passed
+Full-precision patient cytolytic scores	stable_patient_id	130	130	TRUE	all.equal passed
+Primary conventional model results	model	2	2	TRUE	all.equal passed
+Primary HC3 model results	model	2	2	TRUE	all.equal passed
+Probe sensitivity conventional results	model	3	3	TRUE	all.equal passed
+Probe sensitivity HC3 results	model	3	3	TRUE	all.equal passed
+Influence sensitivity results	omitted_patient	4	4	TRUE	all.equal passed
+Diagnostic summary values	model	2	2	TRUE	all.equal passed
+Patient-level diagnostic values	stable_diagnostic_row_id	260	260	TRUE	all.equal passed
+Patient comparison-group counts	group	2	2	TRUE	all.equal passed
+All-array manifest	stable_array_id	178	178	TRUE	all.equal passed

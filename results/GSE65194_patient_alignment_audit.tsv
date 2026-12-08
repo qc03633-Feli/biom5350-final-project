@@ -1,0 +1,5 @@
+object	exact_order_match	n_ids
+patient_meta patient_id	TRUE	130
+patient_meta row names	TRUE	130
+analysis_data patient_id	TRUE	130
+cytolytic_score names	TRUE	130

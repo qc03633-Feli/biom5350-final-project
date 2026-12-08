@@ -1,0 +1,7 @@
+sample_group	analysis_group	inclusion_status	exclusion_reason	arrays
+CellLine		excluded	Excluded nonselected GEO group: CellLine	14
+Healthy		excluded	Excluded nonselected GEO group: Healthy	11
+Her2	non-TNBC	included patient tumor		39
+Luminal A	non-TNBC	included patient tumor		29
+Luminal B	non-TNBC	included patient tumor		30
+TNBC	TNBC	included patient tumor		55

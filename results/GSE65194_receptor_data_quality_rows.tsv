@@ -1,0 +1,2 @@
+GSM	patient_id	sample_group	analysis_group	ER_status	PR_status	HER2_status
+GSM1589121	TUM123	Luminal B	non-TNBC	positive	missing	negative
