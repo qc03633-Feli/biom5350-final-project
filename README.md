@@ -96,4 +96,8 @@ The cytolytic score is a simple two-gene expression summary, not a direct measur
 
 ## Submission record
 
-The submission package contains the final analysis notebook, project instructions, decision log, historical validation record, current result tables and figures, and readable AI prompt/chat history. The confirmed destination is <https://github.com/qc03633-Feli/biom5350-final-project>. The repository was verified as public and cloneable but was empty during packaging; the CoCalc project is not a Git checkout and GitHub write authentication is not available in this runtime, so publication is pending a secure user-completed GitHub login. The source GEO downloads remain outside the repository and are publicly available from the links above. No credentials or downloaded raw/source data are included.
+The analysis notebook, implementation plan, project instructions, validation record, result tables, figures, and AI prompt/chat history are available in this public repository:
+
+https://github.com/qc03633-Feli/biom5350-final-project
+
+The four original GEO input files are stored separately in ../P00_Final_Project_Data/ in CoCalc and are not included in the repository. To reproduce the analysis after cloning, download the files using the instructions above, then run the notebook from the repository directory.
